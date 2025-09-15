@@ -1,0 +1,3 @@
+Installation of software dependencies to create IoT simulation environment
+Simulation of network traffic
+Metrics shown on dashboard

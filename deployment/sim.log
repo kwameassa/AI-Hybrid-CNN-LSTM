@@ -1,0 +1,33 @@
+*** Creating network
+*** Adding controller
+*** Adding hosts:
+h1 h2 h3 h4 h5 h6 h7 h8 h9 h10 h11 h12 h13 h14 h15 
+*** Adding switches:
+s1 s2 
+*** Adding links:
+(5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h1, s1) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h2, s1) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h3, s1) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h4, s1) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h5, s1) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h6, s1) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h7, s1) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h8, s2) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h9, s2) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h10, s2) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h11, s2) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h12, s2) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h13, s2) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h14, s2) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (h15, s2) (100.00Mbit) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(s1, s2) 
+*** Configuring hosts
+h1 h2 h3 h4 h5 h6 h7 h8 h9 h10 h11 h12 h13 h14 h15 
+*** Starting controller
+c0 
+*** Starting 2 switches
+s1 s2 ...(5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (100.00Mbit) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (5.00Mbit 10ms delay) (100.00Mbit) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+
+Starting normal traffic phase...
+Starting anomalous traffic phase...
+Starting normal traffic phase...
+Starting anomalous traffic phase...
+Starting normal traffic phase...
+Starting anomalous traffic phase...
+*** Stopping 1 controllers
+c0 
+*** Stopping 16 links
+................
+*** Stopping 2 switches
+s1 s2 
+*** Stopping 15 hosts
+h1 h2 h3 h4 h5 h6 h7 h8 h9 h10 h11 h12 h13 h14 h15 
+*** Done
